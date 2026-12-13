@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="LINGUVERO">
+  <rect width="1200" height="320" fill="#0B140E"/>
+  <rect x="0" y="0" width="1200" height="6" fill="#C06A4A"/>
+  <circle cx="1040" cy="160" r="92" fill="none" stroke="#8FA893" stroke-width="2" opacity="0.55"/>
+  <circle cx="1080" cy="160" r="92" fill="none" stroke="#C06A4A" stroke-width="2" opacity="0.45"/>
+  <circle cx="1060" cy="120" r="92" fill="none" stroke="#D7A84A" stroke-width="2" opacity="0.35"/>
+  <text x="80" y="158" fill="#F3EEE1" font-family="Georgia, 'Times New Roman', serif" font-size="88" letter-spacing="12">LINGUVERO</text>
+  <text x="84" y="206" fill="#A8BFA9" font-family="Verdana, Geneva, sans-serif" font-size="23" letter-spacing="3">ITALIANO A1–C2 · IL QUADERNO</text>
+  <rect x="84" y="236" width="170" height="3" fill="#C06A4A"/>
+  <text x="84" y="276" fill="#8E9A8C" font-family="Verdana, Geneva, sans-serif" font-size="17" letter-spacing="2">SIN CUENTAS · SIN NUBE · CON ITALIA DENTRO</text>
+</svg>
